@@ -1,6 +1,6 @@
 <!-- 1. 타이핑 애니메이션 헤더 -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA¢er=true&vCenter=true&width=435&lines=Hello%2C+I'm+Junho+Lee!;Backend+Developer+%7C+Java+%26+Spring+Boot" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=A78BFA¢er=true&vCenter=true&width=435&lines=Hello%2C+I'm+Junho+Lee!;Backend+Developer" alt="Typing SVG" />
 </p>
 
 <h1 align="center">👋 Junho Lee</h1>
