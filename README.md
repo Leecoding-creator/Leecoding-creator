@@ -46,7 +46,3 @@
   <img src="https://streak-stats.demolab.com?user=Leecoding-creator&theme=tokyonight" height="165" alt="GitHub Streak" />
 </p>
 
-<!-- 3D Contribution Graph -->
-<p align="center">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" alt="3D Contribution Graph" width="100%" />
-</p>
