@@ -1,7 +1,8 @@
-<!-- 1. 상단 웨이브 배너 (Capsule Render) -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:70a5fd,100:bf91f3&height=200§ion=header&text=Junho%20Lee&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Java%20%26%20Spring%20Boot&descAlignY=60&descSize=20" alt="Header" width="100%" />
-</p>
+<!-- 1. 상단 마크다운 헤더 (깨짐 없음) -->
+<div align="center">
+  <h1>👋 Junho Lee</h1>
+  <p><b>Backend Developer | Java & Spring Boot</b></p>
+</div>
 
 <br/>
 
@@ -41,11 +42,4 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Leecoding-creator&theme=tokyonight" height="165" alt="GitHub Streak" />
-</p>
-
-<br/>
-
-<!-- 5. 하단 푸터 배너 -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,50:70a5fd,100:1a1b27&height=100§ion=footer" alt="Footer" width="100%" />
 </p>
