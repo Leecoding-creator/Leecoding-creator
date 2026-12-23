@@ -1,4 +1,4 @@
-<!-- 1. 상단 마크다운 헤더 (깨짐 없음) -->
+<!-- 1. 상단 마크다운 헤더 -->
 <div align="center">
   <h1>👋 Junho Lee</h1>
   <p><b>Backend Developer | Java & Spring Boot</b></p>
@@ -42,4 +42,12 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Leecoding-creator&theme=tokyonight" height="165" alt="GitHub Streak" />
+</p>
+
+<br/>
+
+<!-- 4. 3D Contribution Graph -->
+<h2 align="center">🧊 3D Contribution Graph</h2>
+<p align="center">
+  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%" />
 </p>
