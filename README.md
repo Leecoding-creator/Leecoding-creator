@@ -45,12 +45,6 @@
 
 <br/>
 
-<!-- 4. 3D Contribution Graph (방금 Actions로 생성한 파일) -->
-<h2 align="center">🧊 3D Contribution Graph</h2>
-<p align="center">
-  <img src="./profile-3d-contrib/profile-night-green.svg" alt="3D Contribution Graph" width="100%" />
-</p>
-
 <!-- 5. 하단 푸터 배너 -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf91f3,50:70a5fd,100:1a1b27&height=100§ion=footer" alt="Footer" width="100%" />
